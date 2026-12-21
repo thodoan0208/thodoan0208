@@ -6,18 +6,19 @@ MSc Data Science — University of the West of England, UK
 
 I connect enterprise data engineering, business analytics and applied data science to support reliable decisions. My professional background includes banking analytics engineering and MIS reporting, enterprise data warehousing, financial analytics, SQL automation, business intelligence and operational analytics.
 
-[Professional website](https://thodoan0208.github.io/) · [LinkedIn](https://linkedin.com/in/tho-doan-914132197)
+[Professional website](https://thodoan0208.github.io/) · [Download Data Scientist CV (PDF)](https://thodoan0208.github.io/Tracy_Doan_Resume.pdf) · [LinkedIn](https://linkedin.com/in/tho-doan-914132197)
 
 ## Featured projects — reproducible portfolio
 
 | Project | Methods | Evidence |
 |---|---|---|
+| [CareAssist AI V1.5](https://github.com/thodoan0208/healthcare-nlp-ml-research) · [Live demo](https://thodoan0208-healthcare-nlp-ml-re-healthcare-airag-appapp-7mek5k.streamlit.app/) | Bilingual administrative FAQ · Sentence Transformers · FAISS · Streamlit · evaluation | 96.15% accuracy, 95.77% macro F1 (26 synthetic cases); Recall@3 100% (16 administrative queries) · research prototype, not clinically validated |
 | [A/B Testing & Uplift Analysis](https://github.com/thodoan0208/ab-testing-uplift-analysis) | Experimentation, ITT, SRM, Holm, T-learner, guardrails | 33 automated tests passed · synthetic |
 | [M5-style Demand Forecasting](https://github.com/thodoan0208/m5-demand-forecasting) | SKU-level seven-day forecasts, rolling-origin backtests, gradient boosting | 11 new tests passed · synthetic; public M5 run pending |
 | [Olist-style Repeat Purchase Prediction](https://github.com/thodoan0208/applied-data-science-projects/tree/main/02-olist-repeat-purchase) | Point-in-time SQL snapshots, logistic regression, gradient boosting, temporal holdout | 11 tests passed · synthetic; public Olist run pending |
 | [AI Analytics Assistant](https://github.com/thodoan0208/applied-data-science-projects/tree/main/05-ai-analytics-assistant) | Offline bilingual NLP intent router, metric catalog, read-only SQL, audit trails | 10 tests passed; 90 KPI checks reconciled · synthetic |
 
-**Data disclosure:** Results in these featured case studies are synthetic and are not employer results, real-world business impact or production deployments. The AI assistant uses offline intent classification, not an LLM. Read each project's methodology and limitations.
+**Data disclosure:** Results in these featured case studies are synthetic and are not employer results or real-world business impact. CareAssist is a deployed research demonstration, not a clinical or commercial production system. The AI assistant uses offline intent classification, not an LLM. Read each project's methodology and limitations.
 
 ## Explore by role
 
