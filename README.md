@@ -8,7 +8,7 @@ MSc Data Science — University of the West of England, UK
 
 I connect enterprise data engineering, business analytics and applied data science to support reliable decisions. My professional background includes banking analytics engineering and MIS reporting, enterprise data warehousing, financial analytics, SQL automation, business intelligence and operational analytics.
 
-[Professional website](https://thodoan0208.github.io/) · [Download Data Scientist CV (PDF)](https://thodoan0208.github.io/Tracy_Doan_Resume.pdf) · [LinkedIn](https://linkedin.com/in/tho-doan-914132197) · [Email](mailto:thodna.work@gmail.com)
+[Professional website](https://thodoan0208.github.io/) · [Download Master CV 2027 (PDF)](https://thodoan0208.github.io/Tracy_Doan_Resume.pdf) · [LinkedIn](https://linkedin.com/in/tracy-doan-65472742b) · [Email](mailto:thodna.work@gmail.com)
 
 ## Professional experience — case studies
 
