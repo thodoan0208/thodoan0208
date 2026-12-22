@@ -53,6 +53,11 @@ Applied ML, NLP retrieval, forecasting and causal experimentation.
 
 **Evidence note:** the M5-style and Olist-style projects have reproducible synthetic runs; actual public dataset runs are pending. CareAssist is an administrative research prototype, not clinically validated. Other projects distinguish tested outputs from templates and planned work.
 
+
+## InsightOps AI — Agentic Analytics (in development)
+
+[Build guide and V0.1 starter](https://github.com/thodoan0208/applied-data-science-projects/blob/main/05-ai-analytics-assistant/docs/insightops_build_guide.md) — deterministic KPI period comparison using approved read-only SQL, maturity checks, evidence and abstention. 7 new local tests passed (17 total including baseline). Typed LLM tool calling and hosted deployment are planned, not implemented. Synthetic data only.
+
 ## Selected project evidence — reproducible portfolio
 
 | Project | Methods | Evidence |
