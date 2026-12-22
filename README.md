@@ -10,6 +10,10 @@ I connect enterprise data engineering, business analytics and applied data scien
 
 [Professional website](https://thodoan0208.github.io/) · [Download Data Scientist CV (PDF)](https://thodoan0208.github.io/Tracy_Doan_Resume.pdf) · [LinkedIn](https://linkedin.com/in/tho-doan-914132197) · [Email](mailto:thodna.work@gmail.com)
 
+## Professional experience — case studies
+
+[Explore five professional case studies](https://github.com/thodoan0208/data-engineering-bi-portfolio/tree/main/professional-case-studies): banking sales & incentive analytics, THACO commercial BI and migration quality, FPT-style reporting automation and manufacturing supplier analytics. Includes a locally verified Python/SQLite demo (7 tests passed). These are independently constructed synthetic reconstructions of general business problems, not employer deliverables or actual business results.
+
 ## Featured projects by target role
 
 Choose the portfolio track most relevant to the role. The ordered projects below demonstrate complementary skills and are not employment titles.
