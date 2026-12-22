@@ -1,6 +1,8 @@
 # Hi, I'm Tracy Doan (Doan Ngoc Anh Tho)
 
-**Senior Data Analytics · Analytics Engineering · Applied Data Science**
+**Data & Analytics Professional | MSc Data Science**
+
+**Target roles:** Senior Data Analyst / Product Data Analyst · Analytics Engineer / Senior BI Analyst · **Middle Data Scientist (Mid-level)**
 
 MSc Data Science — University of the West of England, UK
 
@@ -8,7 +10,46 @@ I connect enterprise data engineering, business analytics and applied data scien
 
 [Professional website](https://thodoan0208.github.io/) · [Download Data Scientist CV (PDF)](https://thodoan0208.github.io/Tracy_Doan_Resume.pdf) · [LinkedIn](https://linkedin.com/in/tho-doan-914132197) · [Email](mailto:thodna.work@gmail.com)
 
-## Featured projects — reproducible portfolio
+## Featured projects by target role
+
+Choose the portfolio track most relevant to the role. The ordered projects below demonstrate complementary skills and are not employment titles.
+
+### Senior Data Analyst / Product Data Analyst
+
+Product growth, marketing measurement and experimentation.
+
+1. [Product Analytics & User Retention](https://github.com/thodoan0208/Build-Project-02-Product-Analytics-User-Retention)
+2. [Marketing Campaign Analytics](https://github.com/thodoan0208/marketing-campaign-analytic)
+3. [A/B Testing & Uplift](https://github.com/thodoan0208/ab-testing-uplift-analysis)
+4. [CareAssist AI V1.5](https://github.com/thodoan0208/healthcare-nlp-ml-research)
+
+[Explore full portfolio](https://github.com/thodoan0208/product-marketing-analytics)
+
+### Analytics Engineer / Senior BI Analyst
+
+Data warehousing, dimensional modelling, quality and BI.
+
+1. [Product Analytics Data Warehouse](https://github.com/thodoan0208/Build-Project-02-Product-Analytics-User-Retention)
+2. [Data Modelling & BI Analytics](https://github.com/thodoan0208/ecommerce-retail-marketing-analytics)
+3. [FMCG Analytics](https://github.com/thodoan0208/fmcg-modern-trade-analytics)
+4. [CareAssist AI V1.5](https://github.com/thodoan0208/healthcare-nlp-ml-research)
+
+[Explore full portfolio](https://github.com/thodoan0208/data-engineering-bi-portfolio)
+
+### Middle Data Scientist (Mid-level)
+
+Applied ML, NLP retrieval, forecasting and causal experimentation.
+
+1. [CareAssist AI V1.5](https://github.com/thodoan0208/healthcare-nlp-ml-research)
+2. [A/B Testing & Uplift](https://github.com/thodoan0208/ab-testing-uplift-analysis)
+3. [M5-style Demand Forecasting](https://github.com/thodoan0208/m5-demand-forecasting)
+4. [Olist-style Repeat Purchase](https://github.com/thodoan0208/applied-data-science-projects/tree/main/02-olist-repeat-purchase)
+
+[Explore full portfolio](https://github.com/thodoan0208/data-science-ai-portfolio)
+
+**Evidence note:** the M5-style and Olist-style projects have reproducible synthetic runs; actual public dataset runs are pending. CareAssist is an administrative research prototype, not clinically validated. Other projects distinguish tested outputs from templates and planned work.
+
+## Selected project evidence — reproducible portfolio
 
 | Project | Methods | Evidence |
 |---|---|---|
@@ -26,7 +67,7 @@ I connect enterprise data engineering, business analytics and applied data scien
 |---|---|
 | [Marketing & Product Analytics](https://github.com/thodoan0208/product-marketing-analytics) | Senior Data Analyst · Product Data Analyst · Growth Analytics |
 | [Data Engineering & Business Intelligence](https://github.com/thodoan0208/data-engineering-bi-portfolio) | Analytics Engineer · Senior BI Analyst |
-| [Data Science & AI](https://github.com/thodoan0208/data-science-ai-portfolio) | Applied Data Scientist · Data Science / AI |
+| [Data Science & AI](https://github.com/thodoan0208/data-science-ai-portfolio) | Middle Data Scientist (Mid-level) · Applied Data Scientist · Data Science / AI |
 | [Applied Data Science Project Collection](https://github.com/thodoan0208/applied-data-science-projects) | Reproducible case studies and learning materials |
 
 ## Product, marketing and commercial analytics
@@ -69,4 +110,4 @@ Additional repositories have differing levels of maturity; consult their individ
 
 Python · SQL · Power BI · Excel · ETL/ELT · Data Modeling · Amazon Redshift · Apache NiFi · Amazon S3 · Statistics · Machine Learning · Git
 
-Open to Senior Data Analyst, Product Data Analyst, Analytics Engineer, Senior BI Analyst and applied Data Scientist opportunities.
+Open to Senior Data Analyst, Product Data Analyst, Analytics Engineer, Senior BI Analyst and Middle Data Scientist (Mid-level) opportunities.
