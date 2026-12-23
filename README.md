@@ -2,7 +2,7 @@
 
 **Data & Analytics Professional | MSc Data Science**
 
-**Target roles:** Senior Data Analyst / Product Data Analyst · Analytics Engineer / Senior BI Analyst · **Middle Data Scientist (Mid-level)**
+**Target roles:** Senior Data Analyst / Product Data Analyst · Analytics Engineer / Senior BI Analyst · **Middle Data Scientist**
 
 MSc Data Science — University of the West of England, UK
 
